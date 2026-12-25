@@ -295,7 +295,7 @@ To <dfn>update an element</dfn> named |element|, the user agent MUST run the fol
 
 When the [=audible flag=] of one of |audioSession|'s [=audio session/elements=] is changing, the user agent MUST run the following steps:
 1. If the [=audible flag=] is changing to `true`, [=try activating=] |audioSession|.
-1. Otherwise, if any |element| of |audioSession|.[=AudioSession/[[elements]]=] has a [=element state|state=] of {{AudioSessionState/interrupted}}, abort these steps.
+1. Otherwise, if any |element| of |audioSession|.[=AudioSession/[[elements]]=] has a [=element state|state=] of {{AudioSessionState/active}} or {{AudioSessionState/interrupted}}, abort these steps.
 1. Otherwise, [=inactivate=] |audioSession|.
 
 ## AudioContext ## {#audiocontext-sink}
