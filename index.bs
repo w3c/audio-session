@@ -179,6 +179,8 @@ partial interface Navigator {
 };
 </pre>
 
+The {{Navigator/audioSession}} getter steps are to return [=this=]'s [=relevant global object=]'s [=associated AudioSession=].
+
 # Audio session algorithms # {#audio-session-algorithms}
 
 ## Update AudioSession's type ## {#audio-session-update-type-algorithm}
