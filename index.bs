@@ -263,7 +263,7 @@ To <dfn>update all AudioSession states</dfn> of a [=top-level browsing context=]
     1. If |audioSession|.[=AudioSession/[[state]]=] is not {{AudioSessionState/active}}, abort these steps.
     1. Let |type| be the result of [=compute the audio session type|computing the type=] of |audioSession|.
     1. If |type| is not an [=exclusive type=], abort these steps.
-    1. If |type| and |updatedType| are both {{AudioSessionType/auto}}, abort these steps.
+    1. If |audioSession|.[=AudioSession/[[type]]=] and |updatedAudioSession|.[=AudioSession/[[type]]=] are both {{AudioSessionType/auto}}, abort these steps.
     1. [=Inactivate=] |audioSession|.
 
 To <dfn>compute the audio session type</dfn> of |audioSession|, the user agent MUST run the following steps:
