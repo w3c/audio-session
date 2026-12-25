@@ -305,12 +305,12 @@ An {{AudioContext}} is an [=audio session/element=] with the following propertie
 * Its [=audible flag=] is `true` if its state is {{AudioContextState/running}} and is sending non zero samples to its destination.
 * Its [=element suspend steps|suspend steps=] are:
     1. Let |audioContext| be the {{AudioContext}} object.
-    1. <a>Queue a control message</a> to
-       {{AudioContext/interruption-start|interrupt}} |audioContext|.
+    1. <a spec=webaudio>Queue a control message</a> to
+        {{AudioContext/interruption-start|interrupt}} |audioContext|.
 * Its [=element resume steps|resume steps=] are:
     1. Let |audioContext| be the {{AudioContext}} object.
-    1. <a>Queue a control message</a> to
-       {{AudioContext/interruption-end|end}} the |audioContext|'s interruption.
+    1. <a spec=webaudio>Queue a control message</a> to
+        {{AudioContext/interruption-end|end}} the |audioContext|'s interruption.
 
 When an {{AudioContext}} is created, the user agent MUST run the following steps:
 1. Let |audioContext| be the newly created {{AudioContext}}.
@@ -340,11 +340,11 @@ When an {{HTMLMediaElement}}'s [=node document=] is changing, the user agent MUS
 
 A microphone capture {{MediaStreamTrack}} is an [=audio session/element=] with the following properties:
 * Its [=default type=] is {{AudioSessionType/play-and-record}}.
-* Its [=audible flag=] is `true` if it is neither [=MediaStreamTrack/ended=] nor [=MediaStreamTrack/muted=].
+* Its [=audible flag=] is `true` if it is neither <a spec=mediacapture-streams for=MediaStreamTrack>ended</a> nor [=MediaStreamTrack/muted=].
 * Its [=element update steps=] are:
     1. Let |track| be the {{MediaStreamTrack}} object.
     1. Let |audioSession| be |track|'s {{AudioSession}}.
-    1. If |audioSession|.[=AudioSession/[[type]]=] is not {{AudioSessionType/play-and-record}} or  {{AudioSessionType/auto}}, [$MediaStreamTrack/track ended by the user agent|end$] |track|.
+    1. If |audioSession|.[=AudioSession/[[type]]=] is not {{AudioSessionType/play-and-record}} or  {{AudioSessionType/auto}}, [=track ended by the user agent|end=] |track|.
 * Its [=element suspend steps|suspend steps=] are:
     1. Let |track| be the {{MediaStreamTrack}} object.
     1. [=Queue a task=] to [$MediaStreamTrack/set a track's muted state|set the muted state$] of |track| to `true`.
