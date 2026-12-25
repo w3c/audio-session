@@ -59,7 +59,7 @@ Additionaly, an audio session [=audio session/element=] has associated steps for
 This specification is defining these steps, the [=default type=] and the [=audible flag=] for some [=audio session=]'s [=audio session/element|elements=] in section [[#integration]].
 Specifications defining other [=audio session/element|elements=] need to define these steps and properties.
 
-A [=top-level browsing context=] has a <dfn>selected audio session</dfn>. In case of a change to any [=audio session=], the user agent will update which [=audio session=] becomes the [=selected audio session=].
+A [=top-level browsing context=] has a <dfn>selected audio session</dfn>, initially null. In case of a change to any [=audio session=], the user agent will update which [=audio session=] becomes the [=selected audio session=].
 A [=top-level browsing context=] is said to have <dfn lt="audio focus" for="top-level browsing context">audio focus</dfn> if its [=selected audio session=] is not `null` and its state is {{AudioSessionState/active}}.
 
 <div class=note>
@@ -242,7 +242,7 @@ To <dfn>update the selected audio session</dfn> of a [=top-level browsing contex
 1. Let |activeAudioSessions| be the list of all the [=audio session|audio sessions=] [=tied to=] {{AudioSession}} objects of |context| and its children in a breadth-first order, that match both the following constraints:
     1. Its [=audio session/state=] is {{AudioSessionState/active}}.
     1. The result of [=compute the audio session type|computing the type=] of the {{AudioSession}} object is an [=exclusive type=].
-1. If |activeAudioSessions| is empty, abort these steps.
+1. If |activeAudioSessions| is empty, set the [=selected audio session=] of |context| to null and abort these steps.
 1. If there is only one [=audio session=] in |activeAudioSessions|, set the [=selected audio session=] to this [=audio session=] and abort these steps.
 1. [=Assert=]: for any {{AudioSession}} object [=tied to=] an [=audio session=] in |activeAudioSessions|'s named |audioSession|, |audioSession|.[=AudioSession/[[type]]=] is {{AudioSessionType/auto}}.
     <div class=note>
