@@ -336,7 +336,7 @@ When an {{HTMLMediaElement}}'s [=node document=] is changing, the user agent MUS
 1. Let |newWindow| be the {{Window}} object associated to |mediaElement|'s new [=node document=], if any or `null` otherwise.
 1. If |newWindow| is not `null`, add |mediaElement| to |newWindow|'s [=associated AudioSession=].[=AudioSession/[[elements]]=].
 
-## Microphone MediaStreamtrack ## {#microphone-track-source}
+## Microphone MediaStreamTrack ## {#microphone-track-source}
 
 A microphone capture {{MediaStreamTrack}} is an [=audio session/element=] with the following properties:
 * Its [=default type=] is {{AudioSessionType/play-and-record}}.
