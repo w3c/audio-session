@@ -123,7 +123,7 @@ In the API, these are represented by the {{AudioSessionType}} enum:
   <dt><dfn for="AudioSessionType" enum-value>play-and-record</dfn></dt>
   <dd>Play and record audio, which is used for recording audio. This is useful in cases microphone is being used or in video conferencing applications.</dd>
   <dt><dfn for="AudioSessionType" enum-value>auto</dfn></dt>
-  <dd>Auto lets the user agent choose the best audio session type according the use of audio by the web page. This is the default type of {{AudioSession}}.</dd>
+  <dd>Auto lets the user agent choose the best audio session type according to the use of audio by the web page. This is the default type of {{AudioSession}}.</dd>
 </dl>
 
 <pre class="idl">
