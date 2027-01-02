@@ -50,7 +50,7 @@ An [=audio session=]'s [=audio session/element=] has a number of properties:
 
 An audio session [=audio session/element=] is an <dfn>audible element</dfn> if its [=audible flag=] is `true`.
 
-Additionaly, an audio session [=audio session/element=] has associated steps for dealing with various state changes. By default, each of these steps is empty list of steps:
+Additionally, an audio session [=audio session/element=] has associated steps for dealing with various state changes. By default, each of these steps is an empty list of steps:
 
 * <dfn data-lt="element update steps" for="audio session">Element update steps</dfn>, which are run whenever the audio session state changes.
 * <dfn data-lt="element suspend steps" for="audio session">Element suspend steps</dfn>, which are run when the audio session state moves from {{AudioSessionState/active}} to either {{AudioSessionState/interrupted}} or {{AudioSessionState/inactive}}.
