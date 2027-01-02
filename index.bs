@@ -141,7 +141,7 @@ An {{AudioSessionType}} is an <dfn>exclusive type</dfn> if it is {{AudioSessionT
 
 ## Audio session states ## {#audio-session-states}
 
-An [=audio session=] can be in one of the following <dfn data-lt="state" for="audio session">state</dfn> , which are represented in the API by the {{AudioSessionState}} enum:
+An [=audio session=] can be in one of the following <dfn data-lt="state" for="audio session">states</dfn>, which are represented in the API by the {{AudioSessionState}} enum:
 
 <dl>
   <dt><dfn for="AudioSessionState" enum-value>active</dfn></dt>
